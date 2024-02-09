@@ -27,7 +27,7 @@ Películas visualizadas desde la pagina y desde admin
 
  # Mas fotos que tomé a lo largo del desarrollo.
 
-
+https://docs.google.com/document/d/100dxY3oJLb10K2xTgTneSzqG9JnZNcbORD_fTeNGFnM/edit?usp=sharing
 
 
 
